@@ -1,0 +1,15 @@
+spring:
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+
+server:
+  tomcat:
+    threads:
+      max: 500
+  port: 8080
+
+logging:
+  level:
+    com.flashsale: INFO
